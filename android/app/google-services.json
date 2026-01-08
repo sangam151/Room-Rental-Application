@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "56946078958",
+    "project_id": "room-rental-app-c636b",
+    "storage_bucket": "room-rental-app-c636b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:56946078958:android:75160fe6689cb037782fff",
+        "android_client_info": {
+          "package_name": "com.sangam.roomrentalapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5KSl0kpxdREYdg-5aReLvwOb1ytk2nx8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
